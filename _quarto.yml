@@ -25,8 +25,15 @@ website:
       - href: index.qmd
       - section: "Pages"
         contents: 
-          - text: "Page 1"
-            href: content/page-01.qmd
+          - text: "Projects"
+            href: content/projects.qmd
+          - text: "Papers"
+            href: content/papers.qmd
+          - text: "Writing"
+            href: content/writing.qmd
+          - text: "Photography"
+            href: content/photos.qmd
+              
   page-footer: 
     center: "&copy; 2026 Marty Downs"
     background: secondary
