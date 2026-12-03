@@ -2,10 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://marty-downs.github.io/profile/index.html</loc>
-    <lastmod>2026-12-03T19:02:21.936Z</lastmod>
+    <lastmod>2026-12-03T19:19:59.580Z</lastmod>
   </url>
   <url>
-    <loc>https://marty-downs.github.io/profile/content/page-01.html</loc>
-    <lastmod>2026-12-03T19:02:21.936Z</lastmod>
+    <loc>https://marty-downs.github.io/profile/content/projects.html</loc>
+    <lastmod>2026-12-03T19:19:59.580Z</lastmod>
+  </url>
+  <url>
+    <loc>https://marty-downs.github.io/profile/content/papers.html</loc>
+    <lastmod>2026-12-03T19:19:59.580Z</lastmod>
+  </url>
+  <url>
+    <loc>https://marty-downs.github.io/profile/content/writing.html</loc>
+    <lastmod>2026-12-03T19:19:59.580Z</lastmod>
   </url>
 </urlset>
