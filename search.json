@@ -14,20 +14,43 @@
     "href": "content/projects.html#sub-title",
     "title": "Projects",
     "section": "Sub-title",
-    "text": "Sub-title\n Coming soon!"
+    "text": "Sub-title\n Coming soon!",
+    "crumbs": [
+      "Pages",
+      "Projects"
+    ]
   },
   {
     "objectID": "content/papers.html#sub-title",
     "href": "content/papers.html#sub-title",
     "title": "Papers",
     "section": "Sub-title",
-    "text": "Sub-title\n Coming soon!"
+    "text": "Sub-title\n Coming soon!",
+    "crumbs": [
+      "Pages",
+      "Papers"
+    ]
+  },
+  {
+    "objectID": "content/photos.html#sub-title",
+    "href": "content/photos.html#sub-title",
+    "title": "Photography",
+    "section": "Sub-title",
+    "text": "Sub-title\n Coming soon!",
+    "crumbs": [
+      "Pages",
+      "Photography"
+    ]
   },
   {
     "objectID": "content/writing.html#sub-title",
     "href": "content/writing.html#sub-title",
     "title": "Writing",
     "section": "Sub-title",
-    "text": "Sub-title\n Coming soon!"
+    "text": "Sub-title\n Coming soon!",
+    "crumbs": [
+      "Pages",
+      "Writing"
+    ]
   }
 ]
