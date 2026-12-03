@@ -1,9 +1,9 @@
 ---
-title: "Page Title"
+title: "Writing"
 ---
 
 <meta name="robots" content="noindex, nofollow">
 
 ## Sub-title
 
-Content
+<i class="fa-solid fa-person-digging"></i> Coming soon!

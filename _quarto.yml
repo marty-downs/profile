@@ -10,8 +10,8 @@ execute:
 
 website:
   favicon: content/images/lter.png
-  title: "LTER Quarto Website Template"
-  repo-url: https://github.com/lter/quarto-website-template
+  title: "Marty Downs"
+  repo-url: https://github.com/marty-downs/profile
   repo-actions: [issue]
   navbar:
     background: primary
@@ -28,7 +28,7 @@ website:
           - text: "Page 1"
             href: content/page-01.qmd
   page-footer: 
-    center: "&copy; 2026 LTER"
+    center: "&copy; 2026 Marty Downs"
     background: secondary
 
 format:
